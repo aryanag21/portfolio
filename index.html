@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Agarwal | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: auto;
+    }
+
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: sticky;
+      top: 0;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(10px);
+      z-index: 10;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      min-height: 82vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 60px 0;
+    }
+
+    .hero-card {
+      max-width: 760px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 7px 14px;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 999px;
+      color: #38bdf8;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+    }
+
+    h1 {
+      font-size: clamp(2.3rem, 6vw, 4.8rem);
+      line-height: 1.05;
+      margin-bottom: 18px;
+    }
+
+    .highlight {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.08rem;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      transition: 0.2s ease;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .btn.primary {
+      background: #38bdf8;
+      color: #020617;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(56, 189, 248, 0.18);
+    }
+
+    section {
+      padding: 70px 0;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 28px;
+      color: #f8fafc;
+    }
+
+    .about-box,
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .about-box p {
+      color: #cbd5e1;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .card h3 {
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      margin-bottom: 14px;
+    }
+
+    .card a {
+      color: #f8fafc;
+      font-weight: 700;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      background: rgba(56, 189, 248, 0.12);
+      color: #bae6fd;
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      padding: 9px 13px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+    }
+
+    .link-card {
+      padding: 18px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      text-align: center;
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .link-card:hover {
+      background: rgba(56, 189, 248, 0.12);
+      transform: translateY(-3px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      color: #94a3b8;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (max-width: 650px) {
+      nav {
+        flex-direction: column;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">Aryan Agarwal</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#links">Links</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-card">
+        <span class="tag">Computer Science Student • AI/ML • Cybersecurity • Cryptography</span>
+        <h1>Hi, I’m <span class="highlight">Aryan</span>. I build practical tech projects.</h1>
+        <p>
+          I’m a B.Tech Computer Science student at VIT Chennai interested in AI/ML,
+          cybersecurity, cryptography, and building real-world software projects.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="mailto:aryan.ag1106@gmail.com">Email Me</a>
+          <a class="btn" href="resume.pdf" target="_blank">Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-box">
+          <p>
+            I am currently pursuing Computer Science at VIT Chennai, with a strong interest in
+            artificial intelligence, machine learning, cybersecurity, and cryptography. I enjoy
+            working on projects that combine problem-solving, programming, and practical impact.
+            I have participated in CTFs and explored areas like post-quantum cryptography,
+            computer vision, and trading algorithms.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>AI Virtual Mouse</h3>
+            <p>Hand-tracking based virtual mouse using camera input, gesture recognition, and PyAutoGUI controls.</p>
+          </div>
+
+          <div class="card">
+            <h3>Bullseye Oracle: Data-Driven Trading with ML Signal Generation</h3>
+            <p>Machine learning based stock signal generation using Random Forest, LSTM, indicators, and backtesting.</p>
+          </div>
+
+          <div class="card">
+            <h3>Smart Sports Companion</h3>
+            <p>Sports companion web project with interactive gameplay modules and real-time fitness-related features.</p>
+          </div>
+
+          <div class="card">
+            <h3>Post-Quantum Cryptography Project</h3>
+            <p>A cryptography-focused project exploring security concepts related to post-quantum systems.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills">
+          <span class="skill">Python</span>
+          <span class="skill">C/C++</span>
+          <span class="skill">Java</span>
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React</span>
+          <span class="skill">SQL</span>
+          <span class="skill">Cryptography</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="links">
+      <div class="container">
+        <h2 class="section-title">Links</h2>
+        <div class="links-grid">
+          <a class="link-card" href="https://github.com/aryanag21" target="_blank">GitHub</a>
+          <a class="link-card" href="https://www.linkedin.com/in/aryan-agarwal-74646731b/" target="_blank">LinkedIn</a>
+          <a class="link-card" href="https://learn.cylabacademy.org/users/Nytfist" target="_blank">CTF Profile</a>
+          <a class="link-card" href="resume.pdf" target="_blank">Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="about-box">
+          <p>Email: <a href="mailto:aryan.ag1106@gmail.com">aryan.ag1106@gmail.com</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/aryan-agarwal-74646731b/" target="_blank">https://www.linkedin.com/in/aryan-agarwal-74646731b/</a></p>
+          <p>GitHub: <a href="https://github.com/aryanag21" target="_blank">https://github.com/aryanag21</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Aryan Agarwal. Built with HTML & CSS.</p>
+  </footer>
+</body>
+</html>
